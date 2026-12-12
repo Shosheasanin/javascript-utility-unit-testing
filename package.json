@@ -1,0 +1,17 @@
+{
+  "name": "unittesting",
+  "version": "1.0.0",
+  "description": "Unit testing project for a JavaScript utility library",
+  "scripts": {
+    "test": "vitest run",
+    "coverage": "vitest run --coverage --coverage.reporter=text --coverage.reporter=lcov"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "Apache-2.0",
+  "type": "module",
+  "devDependencies": {
+    "@vitest/coverage-v8": "^5.1.2",
+    "vitest": "^5.1.2"
+  }
+}
